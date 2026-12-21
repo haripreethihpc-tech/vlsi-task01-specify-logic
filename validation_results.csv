@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (reset=0,enable=1,a=1,b=1)",1,1,PASS,"validate.py run; input=('0', '1', '1', '1'); see test_log.txt"
+T02,Missing or empty input (input_b empty),ERROR: missing value for input_b,ERROR: missing value for input_b,PASS,"validate.py run; input=('0', '1', '1', ''); see test_log.txt"
+T03,Constraint violation (input_a=2),ERROR: input_a=2 violates constraint (must be 0 or 1),ERROR: input_a=2 violates constraint (must be 0 or 1),PASS,"validate.py run; input=('0', '1', '2', '1'); see test_log.txt"

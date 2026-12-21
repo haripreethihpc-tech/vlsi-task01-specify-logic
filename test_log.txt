@@ -1,0 +1,4 @@
+Truth table check: 16 rows, 0 mismatches
+T01 | Normal input (reset=0,enable=1,a=1,b=1) | expected=1 | observed=1 | PASS
+T02 | Missing or empty input (input_b empty) | expected=ERROR: missing value for input_b | observed=ERROR: missing value for input_b | PASS
+T03 | Constraint violation (input_a=2) | expected=ERROR: input_a=2 violates constraint (must be 0 or 1) | observed=ERROR: input_a=2 violates constraint (must be 0 or 1) | PASS
